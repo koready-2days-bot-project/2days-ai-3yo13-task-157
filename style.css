@@ -1,0 +1,8 @@
+body {font-family: Arial, sans-serif; margin:0; padding:0; max-width:390px; margin:auto; background:#f9f9f9;}
+header {background:#ff6600; color:#fff; padding:1rem; text-align:center;}
+main {padding:1rem;}
+label {display:block; margin-top:1rem;}
+input, textarea {width:100%; padding:0.5rem; margin-top:0.3rem; box-sizing:border-box;}
+button {margin-top:1.5rem; padding:0.7rem 1rem; background:#ff6600; color:#fff; border:none; width:100%; font-size:1rem;}
+.msg {color:red; margin-top:0.5rem;}
+#result {background:#fff; padding:1rem; border-radius:4px;}
