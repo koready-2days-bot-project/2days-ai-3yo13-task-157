@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=390, initial-scale=1" />
+  <title>Lieferoo – Order</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header><h1>Lieferoo</h1></header>
+  <main>
+    <h2>Enter delivery details (English)</h2>
+    <form id="orderForm">
+      <label for="address">Address</label>
+      <input type="text" id="address" name="address" placeholder="e.g. 10, Donggyo-ro 51-gil, Mapo-gu, Seoul" required />
+
+      <label for="note">Special request</label>
+      <textarea id="note" name="note" rows="3" placeholder="Any extra instruction"></textarea>
+
+      <button type="submit">Proceed to rider view</button>
+    </form>
+    <p id="msg" class="msg"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
